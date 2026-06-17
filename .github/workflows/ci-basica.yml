@@ -1,0 +1,13 @@
+name: Mi primer workflow
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Mostrar mensaje
+        run: echo "Hola desde GitHub Actions"
